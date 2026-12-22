@@ -1,5 +1,5 @@
-<!-- https://github.com/eclipse-capella/capella-requirements-vp/blob/master/tests/org.polarsys.capella.vp.requirements.ju/model/inputs/model1.reqif -->
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- https://github.com/eclipse-capella/capella-requirements-vp/blob/master/tests/org.polarsys.capella.vp.requirements.ju/model/inputs/model1.reqif -->
 <REQ-IF xmlns="http://www.omg.org/spec/ReqIF/20110401/reqif.xsd" xmlns:reqif="http://www.ibm.com/rm/reqif" xmlns:reqif_1="http://www.prostep.org/reqif" xmlns:rm="http://www.ibm.com/rm" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:xmlns_1.0="http://www.ibm.com/rdm/doors/REQIF/xmlns/1.0">
   <THE-HEADER>
     <REQ-IF-HEADER IDENTIFIER="_e7d88a7b-485b-4dda-8d5e-2822bafe6e90">

@@ -1,5 +1,5 @@
-<!-- https://github.com/strictdoc-project/reqif/blob/main/tests/integration/examples/04_convert_reqif_to_json/sample2_sdoc.reqif -->
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- https://github.com/strictdoc-project/reqif/blob/main/tests/integration/examples/04_convert_reqif_to_json/sample2_sdoc.reqif -->
 <REQ-IF xmlns="http://www.omg.org/spec/ReqIF/20110401/reqif.xsd" xmlns:configuration="https://github.com/strictdoc-project/strictdoc">
   <THE-HEADER>
     <REQ-IF-HEADER IDENTIFIER="REQ-IF-HEADER-a20dd782-7a56-497e-bfae-14d534bdca25">

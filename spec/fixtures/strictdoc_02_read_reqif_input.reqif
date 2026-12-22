@@ -1,5 +1,5 @@
-<!-- https://github.com/strictdoc-project/reqif/blob/main/tests/integration/examples/02_read_reqif/input.reqif -->
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- https://github.com/strictdoc-project/reqif/blob/main/tests/integration/examples/02_read_reqif/input.reqif -->
 <REQ-IF xmlns="http://www.omg.org/spec/ReqIF/20110401/reqif.xsd" xmlns:doors="http://www.ibm.com/rdm/doors/REQIF/xmlns/1.0" xmlns:reqif="http://www.omg.org/spec/ReqIF/20110401/reqif.xsd" xmlns:reqif-common="http://www.prostep.org/reqif" xmlns:reqif-xhtml="http://www.w3.org/1999/xhtml" xmlns:rm="http://www.ibm.com/rm" xmlns:rm-reqif="http://www.ibm.com/rm/reqif" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <THE-HEADER>
     <REQ-IF-HEADER IDENTIFIER="_9dfa817c-bae7-4b33-b3df-7815500b0ff7">
