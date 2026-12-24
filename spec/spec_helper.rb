@@ -4,7 +4,7 @@ require "reqif"
 require "nokogiri"
 require "canon/rspec_matchers"
 
-# Configure Canon to ignore XML comments (lutaml-model doesn't preserve them)
+# Configure Canon to ignore XML comments (lutaml doesn't preserve them)
 # and structural whitespace (input/output formatting may differ)
 Canon::Config.configure do |config|
   config.xml.match.options = {
